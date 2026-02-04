@@ -1,0 +1,46 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Build output
+*.o
+*.obj
+*.a
+*.lib
+
+# VF specific
+logs/
+*.log
+data/
+temp/
+tmp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VF CLI binaries
+cmd/vf/vf
+cmd/vfast/vfast
+
+# Test/run outputs
+test_run/
+*.dylib
+*.so
+
+# Claude AI
+.claude/
+
+# Project specific build artifacts
+vf.dylib
+vf.so.dylib
